@@ -1,6 +1,9 @@
 Gate Type: Default
+
 Gate Input Count: 2
+
 Gate Output Count: 1
+
 Gate Truth Table:
 
 | A | B | OUT |
